@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Biodata Kelompok</title>
+
+<style>
+
+body{
+    margin:0;
+    background:#FFDF82;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    font-family:Arial,sans-serif;
+
+    padding-top:250px;
+}
+
+
+/* Judul */
+.kotak{
+    width:650px;
+    height:90px;
+
+    background:#F9E8A2;
+
+    border:3px solid black;
+    border-radius:25px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,0.3);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    margin-bottom:30px;
+}
+
+
+
+/* Kumpulan kartu */
+.kumpulan{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    width:620px;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+/* Kartu */
+.kotak1{
+
+    width:280px;
+    height:450px;
+
+    background:#F9E8A2;
+
+    border:3px solid black;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 10px 20px rgba(0,0,0,0.3);
+
+}
+
+
+
+/* Foto */
+.foto{
+
+    width:180px;
+    height:180px;
+
+    margin:20px auto;
+
+    border:3px solid black;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 8px 15px rgba(0,0,0,0.3);
+
+}
+
+
+.foto img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+}
+
+
+
+/* Nama */
+.nama{
+
+    width:130px;
+    height:45px;
+
+    margin:20px auto;
+
+    background:#A1CB35;
+
+    border:3px solid black;
+
+    border-radius:20px;
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+
+    font-weight:bold;
+
+
+    box-shadow:0 8px 15px rgba(0,0,0,0.3);
+
+}
+
+
+
+/* Tombol */
+button{
+
+    width:150px;
+    height:50px;
+
+    background:greenyellow;
+
+    border:3px solid black;
+
+    border-radius:15px;
+
+
+    font-size:17px;
+
+    font-weight:bold;
+
+
+    cursor:pointer;
+
+
+    box-shadow:0 8px 15px rgba(0,0,0,0.3);
+
+
+    transition:.3s;
+
+}
+
+
+
+button:hover{
+
+    background:yellow;
+
+    transform:translateY(-5px);
+
+}
+
+
+
+button:active{
+
+    transform:scale(.95);
+
+}
+
+
+
+/* Banner */
+.banner{
+
+    width:100%;
+    height:300px;
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    z-index:-1;
+
+    overflow:hidden;
+
+}
+
+
+.banner img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    opacity:.6;
+
+}
+
+
+.banner::after{
+
+    content:"";
+
+    position:absolute;
+
+    bottom:0;
+    left:0;
+
+    width:100%;
+    height:150px;
+
+
+    background:linear-gradient(
+        to bottom,
+        transparent,
+        #FFDF82
+    );
+
+}
+
+.kotak1{
+    animation:munculAtas 0.8s ease forwards;
+}
+
+
+.kotak1:nth-child(1){
+    animation-delay:0.1s;
+}
+
+.kotak1:nth-child(2){
+    animation-delay:0.2s;
+}
+
+.kotak1:nth-child(3){
+    animation-delay:0.3s;
+}
+
+.taman{
+    animation:munculAtas 1s ease forwards;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="kotak">
+
+<h1>
+Hallo Gess Selamat Datang di Biodata
+</h1>
+
+</div>
+
+
+
+<div class="kumpulan">
+
+
+
+<!-- Daniel -->
+
+<div class="kotak1">
+
+<h2>Kakak Pembimbing</h2>
+
+<div class="foto">
+<img src="daniel.jpeg">
+</div>
+
+<div class="nama">
+Daniel
+</div>
+
+<button onclick="window.location.href='daniel.html'">
+Lihat Profil
+</button>
+
+</div>
+
+
+
+<!-- Devon -->
+
+<div class="kotak1">
+
+<h2>Kakak Pembimbing</h2>
+
+<div class="foto">
+<img src="devon.jpeg">
+</div>
+
+<div class="nama">
+Devon
+</div>
+
+<button onclick="window.location.href='devon.html'">
+Lihat Profil
+</button>
+
+</div>
+
+
+
+<!-- Richard -->
+
+<div class="kotak1">
+
+<h2>Kakak Pembimbing</h2>
+
+<div class="foto">
+<img src="richard.jpeg">
+</div>
+
+<div class="nama">
+Richard
+</div>
+
+<button onclick="window.location.href='richard.html'">
+Lihat Profil
+</button>
+
+</div>
+
+
+
+<!-- Kanaya -->
+
+<div class="kotak1">
+
+<h2>Anggota Kelompok</h2>
+
+<div class="foto">
+<img src="kannaya.jpeg">
+</div>
+
+<div class="nama">
+Kanaya
+</div>
+
+<button onclick="window.location.href='kanaya.html'">
+Lihat Profil
+</button>
+
+</div>
+
+
+
+<!-- Tesa -->
+
+<div class="kotak1">
+
+<h2>Anggota Kelompok</h2>
+
+<div class="foto">
+<img src="tesa.jpeg">
+</div>
+
+<div class="nama">
+Tesa
+</div>
+
+<button onclick="window.location.href='tesa.html'">
+Lihat Profil
+</button>
+
+</div>
+
+
+
+<!-- Darren -->
+
+<div class="kotak1">
+
+<h2>Anggota Kelompok</h2>
+
+<div class="foto">
+<img src="darren.jpeg">
+</div>
+
+<div class="nama">
+Darren
+</div>
+
+<button onclick="window.location.href='darren.html'">
+Lihat Profil
+</button>
+
+</div>
+
+
+
+<!-- Ezra -->
+
+<div class="kotak1">
+
+<h2>Anggota Kelompok</h2>
+
+<div class="foto">
+<img src="ezra.jpeg">
+</div>
+
+<div class="nama">
+Ezra
+</div>
+
+<button onclick="window.location.href='ezra.html'">
+Lihat Profil
+</button>
+
+</div>
+
+
+
+<!-- Renata -->
+
+<div class="kotak1">
+
+<h2>Anggota Kelompok</h2>
+
+<div class="foto">
+<img src="renata.jpeg">
+</div>
+
+<div class="nama">
+Renata
+</div>
+
+<button onclick="window.location.href='renata.html'">
+Lihat Profil
+</button>
+
+</div>
+
+
+
+<!-- Grace -->
+
+<div class="kotak1">
+
+<h2>Anggota Kelompok</h2>
+
+<div class="foto">
+<img src="grace.jpeg">
+</div>
+
+<div class="nama">
+Grace
+</div>
+
+<button onclick="window.location.href='grace.html'">
+Lihat Profil
+</button>
+
+</div>
+
+
+
+<!-- Glen -->
+
+<div class="kotak1">
+
+<h2>Anggota Kelompok</h2>
+
+<div class="foto">
+<img src="glenn.jpeg">
+</div>
+
+<div class="nama">
+Glen
+</div>
+
+<button onclick="window.location.href='glenn.html'">
+Lihat Profil
+</button>
+
+</div>
+
+<!-- Reynold -->
+
+<div class="kotak1">
+
+    <h2>Anggota Kelompok</h2>
+
+    <div class="foto">
+        <img src="reynold.png" alt="Reynold">
+    </div>
+
+    <div class="nama">
+        Reynold
+    </div>
+
+    <button onclick="window.location.href='reynold.html'">
+        Lihat Profil
+    </button>
+
+</div>
+
+<!-- Nathan -->
+
+<div class="kotak1">
+
+    <h2>Anggota Kelompok</h2>
+
+    <div class="foto">
+        <img src="nathanael.jpeg" alt="Nathan">
+    </div>
+
+    <div class="nama">
+        Nathan
+    </div>
+
+    <button onclick="window.location.href='nathan.html'">
+        Lihat Profil
+    </button>
+
+</div>
+
+<!-- Josie -->
+
+<div class="kotak1">
+
+<h2>Anggota Kelompok</h2>
+
+<div class="foto">
+<img src="josie.jpeg" alt="Josie">
+</div>
+
+<div class="nama">
+Josie
+</div>
+
+<button onclick="window.location.href='josie.html'">
+Lihat Profil
+</button>
+
+</div>
+
+<div class="taman">
+
+</div>
+
+
+
+
+</div>
+
+
+
+<div class="banner">
+
+<img src="kelompoknya5.jpeg">
+
+</div>
+
+
+
+</body>
+
+</html>
